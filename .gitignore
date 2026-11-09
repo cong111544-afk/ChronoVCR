@@ -1,0 +1,78 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+
+# Environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data and model artifacts
+data/*
+!data/README.md
+*.h5ad
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.pickle
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Local environment
+.env
+.env.*
+
+# Local environments and temporary files
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.*
+!.env.example
+.Rhistory
+.RData
+*.log
+*.zip
+
+# Large model checkpoints and intermediate arrays
+*.ckpt
+*.pth
+*.pt
+*.safetensors
+*.npy
+*.npz
+*.h5
+*.h5ad
+
+# Sensitive materials
+*.pem
+*.key
+id_rsa
+id_ed25519
+credentials.json
+secrets.json
+
+# Audit and temporary outputs
+github_audit/
+tmp/
+temp/

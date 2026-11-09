@@ -1,0 +1,4 @@
+dataset	metric	domain	n_heldout_folds	macro_mean_fold_improvement_percent	median_fold_improvement_percent	min_fold_improvement_percent	max_fold_improvement_percent	folds_improved	folds_total	exact_one_sided_sign_p	bh_q_value
+ZESTA	spatial_radial_w1	spatial	4	18.147711447294927	18.512549956892062	9.375401167180993	26.190344708214592	4	4	0.0625	0.1458333333333333
+Human	spatial_radial_w1	spatial	2	6.642565342312347	6.642565342312347	-5.499090811693201	18.78422149631789	1	2	0.75	1.0
+ARTISTA	spatial_radial_w1	spatial	3	1.4692810545020876	2.1914465396004443	-0.9961732462703284	3.2125698701761465	2	3	0.5	0.7

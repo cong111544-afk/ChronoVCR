@@ -1,0 +1,16 @@
+panel	dataset	stage	program	metric	value	lower	median	upper
+A	ARTISTA	5DPI	Annotation composition	section_balanced_total_variation	0.145945895827774			
+B	ARTISTA	5DPI	reactive_EGC_rIPC	target_deviation_rms_z	0.0609795012314636			
+C	ARTISTA	5DPI	reactive_EGC_rIPC	leave_one_section_out_rms	0.0609795012314636	0.0550153410434958	0.0595188635774743	0.0724114688171539
+A	ARTISTA	10DPI	Annotation composition	section_balanced_total_variation	0.1727770286781288			
+B	ARTISTA	10DPI	reactive_EGC_rIPC	target_deviation_rms_z	0.0861133402876797			
+C	ARTISTA	10DPI	reactive_EGC_rIPC	leave_one_section_out_rms	0.0861133402876797	0.085155900635158	0.0873254382161481	0.1071269752090384
+A	ARTISTA	15DPI	Annotation composition	section_balanced_total_variation	0.2059301529504459			
+B	ARTISTA	15DPI	reactive_EGC_rIPC	target_deviation_rms_z	0.3683293489702735			
+C	ARTISTA	15DPI	reactive_EGC_rIPC	leave_one_section_out_rms	0.3683293489702735	0.3269017630849731	0.369602706969251	0.4165963037635483
+D	Human	W08	40D transcriptional state	section_balanced_normalized_sliced_w1	0.3409203408020595			
+E	Human	W08	astrocyte	program_rms_z	0.0138658477545583			
+D	Human	W09	40D transcriptional state	section_balanced_normalized_sliced_w1	0.5409319538924052			
+E	Human	W09	astrocyte	program_rms_z	0.2138638022031262			
+F	Human	W08	astrocyte	leave_one_section_out_rms	0.0138658477545583	0.0086285137955739		0.0358154182317414
+F	Human	W09	astrocyte	leave_one_section_out_rms	0.2138638022031262	0.2067387178450435		0.2215548595210237

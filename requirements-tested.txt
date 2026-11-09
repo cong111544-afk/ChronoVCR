@@ -1,0 +1,8 @@
+# Versions observed in the original research environment.
+# CPU PyTorch build; GPU users should install the matching PyTorch wheel.
+numpy==2.5.2
+pandas==3.0.5
+POT==0.9.7.post1
+psutil==7.2.2
+torch==2.10.0+cpu
+torchdiffeq==0.2.5

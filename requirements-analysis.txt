@@ -1,0 +1,8 @@
+# Optional biological data analysis dependencies.
+# Install only when running the corresponding analysis scripts.
+anndata
+scanpy
+matplotlib
+scipy
+h5py
+scikit-learn

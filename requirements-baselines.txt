@@ -1,0 +1,3 @@
+# Optional baseline dependencies.
+# Install only when reproducing the corresponding baseline experiments.
+moscot
